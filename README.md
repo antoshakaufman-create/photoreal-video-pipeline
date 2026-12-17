@@ -122,3 +122,7 @@ input/  work/  deliver/   исходники / промежуточное / ре
 ```
 
 Перед правкой фильтров прочитай раздел «Грабли» в `docs/CALIBRATION_NOTES.md`.
+
+## Лицензия
+
+MIT — см. [LICENSE](LICENSE).
