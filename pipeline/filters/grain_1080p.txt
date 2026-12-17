@@ -1,0 +1,1 @@
+[0:v]format=yuv444p10le,split=3[c1][c2][c3];[c1]extractplanes=u[bu];[c2]extractplanes=v[bv];[c3]format=gray10le[hY];[hY]split[h1][h2];[h2]lut=y=min(1023\,max(0\,val+64)),noise=c0s=22:c0f=t+u,lut=y=max(0\,val-64)[g2];[h1][g2]lut2=c0=x+(y-x)*(0.92-0.80*min(1\,max(0\,(x-700)/280)))[gY];[gY][bu][bv]mergeplanes=mapping=0x001020:format=yuv444p10le[grain]

@@ -1,0 +1,1 @@
+[base]format=yuv444p10le,cas=strength=0.15,split=2[cA][cB];[cA]noise=c0s=14:c0f=u:all_seed=1111[g2];[cB][g2]lut2=c0=x+(y-x)*(0.92-0.80*min(1\,max(0\,(x-700)/280)))[out]

@@ -1,0 +1,4 @@
+numpy>=1.24
+pillow>=10
+requests>=2.31   # modal/test_leaf.py
+# modal>=1.0     # опционально: облачная часть для картинок

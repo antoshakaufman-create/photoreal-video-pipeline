@@ -1,0 +1,14 @@
+input/*
+!input/.gitkeep
+work/
+deliver/
+*.mp4
+*.mov
+*.mkv
+*.png
+*.jpg
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.photoreal_token
